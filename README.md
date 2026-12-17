@@ -1,6 +1,6 @@
 ## Hello
 
-I am a physics undergraduate with a strong interest in mathematical and theoretical physics.
+I am a physics undergraduate with a strong interest in theoretical physics.
 
 This GitHub profile is used to store notes/projects about things I find interesting enough to feel the need to archive it, AKA random bs.
 <!--
